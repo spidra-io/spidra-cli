@@ -120,6 +120,8 @@ npm test        # builds, then runs the CLI against a fake API
 npm link        # puts your build on your PATH as `spidra`
 ```
 
+To release, bump the version in `package.json`, `package-lock.json` and `src/version.ts`, then push to `main`. GitHub Actions tests it, publishes it to npm and creates the GitHub release.
+
 ## License
 
 MIT
