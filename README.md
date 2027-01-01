@@ -20,7 +20,7 @@ This shows a code such as `BCDF-GHJK` and opens `app.spidra.io/device` in your b
 
 Only approve a code you just asked for yourself. If someone sends you a code or a link to approve, deny it: approving gives them a key to your account.
 
-The key is saved in `~/.config/spidra/credentials.json` (`%APPDATA%\spidra` on Windows), readable only by you. `spidra logout` deletes that key on Spidra and removes the file.
+The key is saved in `~/.config/spidra/credentials.json` (`%APPDATA%\spidra` on Windows), readable only by you. `spidra logout` deletes that key on Spidra and removes the file. You can also revoke it from the dashboard: it appears under Connected apps on the API Keys page.
 
 Other ways in:
 

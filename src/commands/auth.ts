@@ -232,7 +232,7 @@ async function logout() {
   } else if (result.revoked) info(`${green("Signed out.")} The key made by \`spidra login\` is deleted.`);
   else {
     info(`Removed the key from this computer, but couldn't reach Spidra to delete it.`);
-    info(`Delete the "Spidra CLI on …" key on https://app.spidra.io/dashboard/api-keys`);
+    info("Revoke \"Spidra CLI\" under Connected apps on https://app.spidra.io/dashboard/api-keys");
   }
   if (envSet) info("SPIDRA_API_KEY is still set in this shell, so commands will keep using that key.");
 }
