@@ -1,0 +1,41 @@
+{
+  "name": "spidra-cli",
+  "version": "0.1.0",
+  "description": "The official Spidra CLI: search the web, scrape pages to Markdown or JSON, crawl sites and parse documents from your terminal",
+  "keywords": ["spidra", "cli", "web scraping", "scraping", "crawling", "markdown", "ai agents"],
+  "homepage": "https://docs.spidra.io/cli",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/spidra-io/spidra-cli"
+  },
+  "bugs": "https://github.com/spidra-io/spidra-cli/issues",
+  "license": "MIT",
+  "author": "Spidra <hello@spidra.io>",
+  "type": "module",
+  "bin": {
+    "spidra": "dist/index.js"
+  },
+  "files": ["dist", "README.md", "LICENSE"],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "prepare": "npm run build",
+    "typecheck": "tsc --noEmit",
+    "test": "npm run build && node --test tests/*.test.mjs"
+  },
+  "dependencies": {
+    "commander": "^15.1.0",
+    "spidra": "^0.10.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsup": "^8.0.0",
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
